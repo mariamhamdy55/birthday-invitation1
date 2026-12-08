@@ -1,0 +1,6 @@
+{
+  "name": "Maison Velours",
+  "description": "A five-act luxury commercial film and interactive invitation showcase in ivory cotton paper, burgundy velvet, and champagne gold.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
